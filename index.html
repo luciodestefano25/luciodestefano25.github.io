@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Robot con Inteligencia Artificial</title>
+
+<style>
+body {
+    background-color: #0b0f1a;
+    color: #00e6ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 60px;
+}
+
+/* ===== CARA DEL ROBOT ===== */
+.robot {
+    width: 180px;
+    height: 200px;
+    background: #1f2933;
+    margin: 0 auto;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #00e6ff;
+    position: relative;
+}
+
+/* OJOS */
+.ojo {
+    width: 30px;
+    height: 30px;
+    background: #00e6ff;
+    border-radius: 50%;
+    position: absolute;
+    top: 50px;
+    animation: parpadeo 3s infinite;
+}
+
+.ojo.izq { left: 40px; }
+.ojo.der { right: 40px; }
+
+/* PARPADEO */
+@keyframes parpadeo {
+    0%, 90%, 100% { height: 30px; }
+    95% { height: 5px; }
+}
+
+/* BOCA */
+.boca {
+    width: 80px;
+    height: 8px;
+    background: #00e6ff;
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* ===== TEXTO QUE SE ESCRIBE SOLO ===== */
+.texto {
+    margin-top: 40px;
+    font-size: 20px;
+    width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 3px solid #00e6ff;
+    animation: escribir 5s steps(40) forwards, cursor 0.7s infinite;
+}
+
+/* ANIMACIÓN ESCRIBIR */
+@keyframes escribir {
+    from { width: 0; }
+    to { width: 520px; }
+}
+
+/* CURSOR */
+@keyframes cursor {
+    0%, 50% { border-color: #00e6ff; }
+    51%, 100% { border-color: transparent; }
+}
+</style>
+</head>
+
+<body>
+
+    <div class="robot">
+        <div class="ojo izq"></div>
+        <div class="ojo der"></div>
+        <div class="boca"></div>
+    </div>
+
+    <div class="texto">
+        Iniciando inteligencia artificial... Aprendiendo del futuro.
+    </div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Pagina sobre robots y futuro</title>
+	<link rel="stylesheet" type="text/css" href="estilo.css">
+</head>
+<body>
+	<h1>Robots con cerebro: una hisotria del futuro</h1>
+	<div class="contenido">
+		<div class="articulos">
+			<div class="secciones">
+				<div>
+					<h2></h2>
+					<p>La IA permite que los robots aprendan y hagan tareas como personas. Hoy en día existen robots asistentes, que son humanoides y modificados como “superhumanos”.
+ .</p>
+				</div>
+				<div><img src="imag/robot.jpg"></div>
+			</div>
+			<div class="secciones">
+				<div>
+					<h2></h2>
+					<p>En el futuro podrían convivir con nosotros, ayudar en trabajos, ser cuidadores de personas y guías en exploraciones ya que no corren los mismos riesgos humanos como nosotros.
+ .</p>
+				</div>
+				<div><img src="imag/robot2.jpg"></div>
+			</div>
+			<div class="secciones">
+				<div>
+					<h2></h2>
+					<p>La verdadera pregunta es si estamos listos para un mundo lleno de robots inteligentes.
+ .</p>
+				</div>
+				<div><img src="imag/robot3.jpg"></div>
+			</div>
+		</div>
+		<div class="menu-secundario">
+			<a href="">Mas articulos</a>
+			<a href="">Mas articulos</a>
+			<a href="">Mas articulos</a>
+		</div>
+	</div>
+	 <footer>
+	 	 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+	 	 tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+	 	 quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+	 	 consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+	 	 cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+	 	 proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+	 </footer>
+
+</body>
+</html>
